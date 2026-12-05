@@ -1,1 +1,5 @@
 date,region,business_cycle_quadrant,liquidity_label,changed,note
+2026-12-04,US,Stagflation,Tightening,first,"SAMPLE: payrolls -6k, core CPI nowcast 2.9% vs 2.6% Sep; Fed hiking, 10y >=5%"
+2026-12-04,Euro area,Stagflation,Tightening,first,"SAMPLE low confidence: HICP 3.7%/core 2.4% falling; growth not gathered"
+2026-12-04,UK,Unclassified,n/a,first,SAMPLE: no UK data gathered
+2026-12-04,China,Deflation/slowdown,n/a,first,SAMPLE low confidence: HSI -13% YTD; no NBS data

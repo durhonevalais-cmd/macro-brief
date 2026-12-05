@@ -1,0 +1,3 @@
+# Published artifacts (private claude.ai)
+- Index "Macro Brief": slug be9224ed-b84a-483e-bbe2-ca2a61bdd907, https://claude.ai/artifact/QXtLxopbCWFGiKGgA2Tuy8 (source: archive/index/index.html)
+- 2026-12-04 daily (SAMPLE): slug 70095292-baad-4634-92e8-f0596cde3d5a, https://claude.ai/artifact/EqR3gVhLsKLz8WPVdkzJkZ

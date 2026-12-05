@@ -1,0 +1,179 @@
+{
+ "retrieved": "2026-12-05 16:05 UTC",
+ "markets": {
+  "S&P 500": {
+   "error": "no data"
+  },
+  "Nasdaq 100": {
+   "error": "no data"
+  },
+  "Russell 2000": {
+   "error": "no data"
+  },
+  "S&P 500 fut": {
+   "error": "no data"
+  },
+  "XLK": {
+   "error": "no data"
+  },
+  "XLF": {
+   "error": "no data"
+  },
+  "XLE": {
+   "error": "no data"
+  },
+  "XLI": {
+   "error": "no data"
+  },
+  "XLV": {
+   "error": "no data"
+  },
+  "XLY": {
+   "error": "no data"
+  },
+  "XLP": {
+   "error": "no data"
+  },
+  "XLU": {
+   "error": "no data"
+  },
+  "XLB": {
+   "error": "no data"
+  },
+  "XLRE": {
+   "error": "no data"
+  },
+  "XLC": {
+   "error": "no data"
+  },
+  "Euro Stoxx 50": {
+   "error": "no data"
+  },
+  "DAX": {
+   "error": "no data"
+  },
+  "FTSE 100": {
+   "error": "no data"
+  },
+  "CSI 300": {
+   "error": "no data"
+  },
+  "Hang Seng": {
+   "error": "no data"
+  },
+  "VIX": {
+   "error": "no data"
+  },
+  "VIX3M": {
+   "error": "no data"
+  },
+  "MOVE": {
+   "error": "no data"
+  },
+  "DXY": {
+   "error": "no data"
+  },
+  "EUR/USD": {
+   "error": "no data"
+  },
+  "GBP/USD": {
+   "error": "no data"
+  },
+  "USD/JPY": {
+   "error": "no data"
+  },
+  "USD/CNH": {
+   "error": "no data"
+  },
+  "AUD/USD": {
+   "error": "no data"
+  },
+  "WTI": {
+   "error": "no data"
+  },
+  "Brent": {
+   "error": "no data"
+  },
+  "Nat gas": {
+   "error": "no data"
+  },
+  "Copper": {
+   "error": "no data"
+  },
+  "Gold": {
+   "error": "no data"
+  },
+  "Fed funds fut (front)": {
+   "error": "no data"
+  },
+  "SOFR 3M fut (front)": {
+   "error": "no data"
+  }
+ },
+ "fred": {
+  "UST 2y": {
+   "series": "DGS2",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "UST 10y": {
+   "series": "DGS10",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "UST 30y": {
+   "series": "DGS30",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "UST 3m": {
+   "series": "DGS3MO",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "2s10s": {
+   "series": "T10Y2Y",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "3m10y": {
+   "series": "T10Y3M",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "10y real": {
+   "series": "DFII10",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "10y breakeven": {
+   "series": "T10YIE",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "Fed funds eff": {
+   "series": "DFF",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "SOFR": {
+   "series": "SOFR",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "US HY OAS": {
+   "series": "BAMLH0A0HYM2",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "US IG OAS": {
+   "series": "BAMLC0A0CM",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "Euro HY OAS": {
+   "series": "BAMLHE00EHYIOAS",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "NFCI": {
+   "series": "NFCI",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "Initial claims": {
+   "series": "ICSA",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  },
+  "Continuing claims": {
+   "series": "CCSA",
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+  }
+ }
+}

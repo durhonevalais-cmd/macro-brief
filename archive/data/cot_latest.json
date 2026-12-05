@@ -1,0 +1,257 @@
+{
+ "latest_report_date": "2026-12-01",
+ "release": "2026-12-04",
+ "source": "manual: cftc.gov/dea/futures/financial_lf.htm via web fetch (fetch_cot.py blocked); commodities from secondary source, unverified",
+ "rows": [
+  {
+   "market": "S&P 500 E-mini",
+   "group": "Asset Managers",
+   "net": 931356,
+   "net_chg": 14806,
+   "oi": 2093279,
+   "net_pct_oi": 44.5,
+   "net_pct_oi_chg_pp": 2.4,
+   "pct_3y": null
+  },
+  {
+   "market": "S&P 500 E-mini",
+   "group": "Leveraged Funds",
+   "net": -248360,
+   "net_chg": -15923,
+   "oi": 2093279,
+   "net_pct_oi": -11.9,
+   "net_pct_oi_chg_pp": -1.2,
+   "pct_3y": null
+  },
+  {
+   "market": "Nasdaq 100 E-mini",
+   "group": "Asset Managers",
+   "net": 82414,
+   "net_chg": -4056,
+   "oi": 311327,
+   "net_pct_oi": 26.5,
+   "net_pct_oi_chg_pp": -0.8,
+   "pct_3y": null
+  },
+  {
+   "market": "Nasdaq 100 E-mini",
+   "group": "Leveraged Funds",
+   "net": -18061,
+   "net_chg": -9124,
+   "oi": 311327,
+   "net_pct_oi": -5.8,
+   "net_pct_oi_chg_pp": -3.0,
+   "pct_3y": null
+  },
+  {
+   "market": "Russell 2000 E-mini",
+   "group": "Asset Managers",
+   "net": 15536,
+   "net_chg": -4460,
+   "oi": 452051,
+   "net_pct_oi": 3.4,
+   "net_pct_oi_chg_pp": -0.9,
+   "pct_3y": null
+  },
+  {
+   "market": "Russell 2000 E-mini",
+   "group": "Leveraged Funds",
+   "net": -31168,
+   "net_chg": -22629,
+   "oi": 452051,
+   "net_pct_oi": -6.9,
+   "net_pct_oi_chg_pp": -5.1,
+   "pct_3y": null
+  },
+  {
+   "market": "UST 2y",
+   "group": "Asset Managers",
+   "net": 1619276,
+   "net_chg": -7663,
+   "oi": 4014936,
+   "net_pct_oi": 40.3,
+   "net_pct_oi_chg_pp": 1.4,
+   "pct_3y": null
+  },
+  {
+   "market": "UST 2y",
+   "group": "Leveraged Funds",
+   "net": -1174419,
+   "net_chg": -29523,
+   "oi": 4014936,
+   "net_pct_oi": -29.3,
+   "net_pct_oi_chg_pp": -1.9,
+   "pct_3y": null
+  },
+  {
+   "market": "UST 10y",
+   "group": "Asset Managers",
+   "net": 3246975,
+   "net_chg": -86117,
+   "oi": 6256437,
+   "net_pct_oi": 51.9,
+   "net_pct_oi_chg_pp": 1.4,
+   "pct_3y": null
+  },
+  {
+   "market": "UST 10y",
+   "group": "Leveraged Funds",
+   "net": -2468464,
+   "net_chg": 98452,
+   "oi": 6256437,
+   "net_pct_oi": -39.5,
+   "net_pct_oi_chg_pp": -0.5,
+   "pct_3y": null
+  },
+  {
+   "market": "Ultra UST bond",
+   "group": "Asset Managers",
+   "net": 982901,
+   "net_chg": 15971,
+   "oi": 2481921,
+   "net_pct_oi": 39.6,
+   "net_pct_oi_chg_pp": 3.1,
+   "pct_3y": null
+  },
+  {
+   "market": "Ultra UST bond",
+   "group": "Leveraged Funds",
+   "net": -881797,
+   "net_chg": -598,
+   "oi": 2481921,
+   "net_pct_oi": -35.5,
+   "net_pct_oi_chg_pp": -2.3,
+   "pct_3y": null
+  },
+  {
+   "market": "SOFR 3M",
+   "group": "Asset Managers",
+   "net": 319157,
+   "net_chg": 121917,
+   "oi": 13478874,
+   "net_pct_oi": 2.4,
+   "net_pct_oi_chg_pp": 0.9,
+   "pct_3y": null
+  },
+  {
+   "market": "SOFR 3M",
+   "group": "Leveraged Funds",
+   "net": -2452730,
+   "net_chg": -65449,
+   "oi": 13478874,
+   "net_pct_oi": -18.2,
+   "net_pct_oi_chg_pp": -0.2,
+   "pct_3y": null
+  },
+  {
+   "market": "EUR",
+   "group": "Asset Managers",
+   "net": 188237,
+   "net_chg": 37675,
+   "oi": 914133,
+   "net_pct_oi": 20.6,
+   "net_pct_oi_chg_pp": 4.3,
+   "pct_3y": null
+  },
+  {
+   "market": "EUR",
+   "group": "Leveraged Funds",
+   "net": -62701,
+   "net_chg": -6478,
+   "oi": 914133,
+   "net_pct_oi": -6.9,
+   "net_pct_oi_chg_pp": -0.8,
+   "pct_3y": null
+  },
+  {
+   "market": "JPY",
+   "group": "Asset Managers",
+   "net": 53047,
+   "net_chg": -37499,
+   "oi": 458509,
+   "net_pct_oi": 11.6,
+   "net_pct_oi_chg_pp": -7.4,
+   "pct_3y": null
+  },
+  {
+   "market": "JPY",
+   "group": "Leveraged Funds",
+   "net": -25512,
+   "net_chg": -17830,
+   "oi": 458509,
+   "net_pct_oi": -5.6,
+   "net_pct_oi_chg_pp": -4.0,
+   "pct_3y": null
+  },
+  {
+   "market": "GBP",
+   "group": "Asset Managers",
+   "net": -94585,
+   "net_chg": 4521,
+   "oi": 281929,
+   "net_pct_oi": -33.5,
+   "net_pct_oi_chg_pp": 4.8,
+   "pct_3y": null
+  },
+  {
+   "market": "GBP",
+   "group": "Leveraged Funds",
+   "net": 20693,
+   "net_chg": -6215,
+   "oi": 281929,
+   "net_pct_oi": 7.3,
+   "net_pct_oi_chg_pp": -3.1,
+   "pct_3y": null
+  },
+  {
+   "market": "WTI",
+   "group": "Managed Money (unverified, no OI)",
+   "net": 11962,
+   "net_chg": 48,
+   "oi": null,
+   "net_pct_oi": null,
+   "net_pct_oi_chg_pp": null,
+   "pct_3y": null
+  },
+  {
+   "market": "Nat gas (HH)",
+   "group": "Managed Money (unverified, no OI)",
+   "net": -250649,
+   "net_chg": -10349,
+   "oi": null,
+   "net_pct_oi": null,
+   "net_pct_oi_chg_pp": null,
+   "pct_3y": null
+  },
+  {
+   "market": "Gold",
+   "group": "Managed Money (unverified, no OI)",
+   "net": 92294,
+   "net_chg": -9117,
+   "oi": null,
+   "net_pct_oi": null,
+   "net_pct_oi_chg_pp": null,
+   "pct_3y": null
+  },
+  {
+   "market": "Silver",
+   "group": "Managed Money (unverified, no OI)",
+   "net": -1137,
+   "net_chg": -222,
+   "oi": null,
+   "net_pct_oi": null,
+   "net_pct_oi_chg_pp": null,
+   "pct_3y": null
+  },
+  {
+   "market": "Copper",
+   "group": "Managed Money (unverified, no OI)",
+   "net": 18341,
+   "net_chg": -5240,
+   "oi": null,
+   "net_pct_oi": null,
+   "net_pct_oi_chg_pp": null,
+   "pct_3y": null
+  }
+ ]
+}
