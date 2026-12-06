@@ -1,179 +1,425 @@
 {
- "retrieved": "2026-12-05 16:05 UTC",
+ "retrieved": "2026-12-06 19:33 UTC",
  "markets": {
   "S&P 500": {
-   "error": "no data"
+   "ticker": "^GSPC",
+   "level": 7297.0698,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -1.47,
+   "chg_1w_pct": -0.01,
+   "chg_1m_pct": -5.09
   },
   "Nasdaq 100": {
-   "error": "no data"
+   "ticker": "^NDX",
+   "level": 26895.3906,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -2.59,
+   "chg_1w_pct": 0.63,
+   "chg_1m_pct": -5.42
   },
   "Russell 2000": {
-   "error": "no data"
+   "ticker": "^RUT",
+   "level": 2772.9099,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.21,
+   "chg_1w_pct": 0.82,
+   "chg_1m_pct": -2.94
   },
   "S&P 500 fut": {
-   "error": "no data"
+   "ticker": "ES=F",
+   "level": 7305.0,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -1.49,
+   "chg_1w_pct": -0.04,
+   "chg_1m_pct": -5.38
   },
   "XLK": {
-   "error": "no data"
+   "ticker": "XLK",
+   "level": 160.81,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -3.76,
+   "chg_1w_pct": 0.41,
+   "chg_1m_pct": -8.89
   },
   "XLF": {
-   "error": "no data"
+   "ticker": "XLF",
+   "level": 56.45,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.27,
+   "chg_1w_pct": -1.24,
+   "chg_1m_pct": -4.65
   },
   "XLE": {
-   "error": "no data"
+   "ticker": "XLE",
+   "level": 62.91,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 0.13,
+   "chg_1w_pct": 2.01,
+   "chg_1m_pct": -0.96
   },
   "XLI": {
-   "error": "no data"
+   "ticker": "XLI",
+   "level": 170.65,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.96,
+   "chg_1w_pct": 3.07,
+   "chg_1m_pct": 0.7
   },
   "XLV": {
-   "error": "no data"
+   "ticker": "XLV",
+   "level": 185.38,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 1.57,
+   "chg_1w_pct": 0.64,
+   "chg_1m_pct": -2.26
   },
   "XLY": {
-   "error": "no data"
+   "ticker": "XLY",
+   "level": 119.95,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.68,
+   "chg_1w_pct": -0.02,
+   "chg_1m_pct": -1.95
   },
   "XLP": {
-   "error": "no data"
+   "ticker": "XLP",
+   "level": 92.62,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 1.0,
+   "chg_1w_pct": -0.06,
+   "chg_1m_pct": 0.74
   },
   "XLU": {
-   "error": "no data"
+   "ticker": "XLU",
+   "level": 44.41,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.54,
+   "chg_1w_pct": 1.55,
+   "chg_1m_pct": 1.83
   },
   "XLB": {
-   "error": "no data"
+   "ticker": "XLB",
+   "level": 52.59,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 0.75,
+   "chg_1w_pct": 0.84,
+   "chg_1m_pct": -2.43
   },
   "XLRE": {
-   "error": "no data"
+   "ticker": "XLRE",
+   "level": 44.36,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 1.07,
+   "chg_1w_pct": 0.5,
+   "chg_1m_pct": -1.68
   },
   "XLC": {
-   "error": "no data"
+   "ticker": "XLC",
+   "level": 108.03,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.55,
+   "chg_1w_pct": 0.51,
+   "chg_1m_pct": 2.92
   },
   "Euro Stoxx 50": {
-   "error": "no data"
+   "ticker": "^STOXX50E",
+   "level": 6201.54,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.31,
+   "chg_1w_pct": 1.84,
+   "chg_1m_pct": -1.02
   },
   "DAX": {
-   "error": "no data"
+   "ticker": "^GDAXI",
+   "level": 25917.0508,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 0.4,
+   "chg_1w_pct": 1.87,
+   "chg_1m_pct": -1.97
   },
   "FTSE 100": {
-   "error": "no data"
+   "ticker": "^FTSE",
+   "level": 10976.2998,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 0.46,
+   "chg_1w_pct": 2.59,
+   "chg_1m_pct": 1.36
   },
   "CSI 300": {
-   "error": "no data"
+   "ticker": "000300.SS",
+   "level": 4005.7913,
+   "asof": "2026-12-04",
+   "chg_1d_pct": null,
+   "chg_1w_pct": null,
+   "chg_1m_pct": null
   },
   "Hang Seng": {
-   "error": "no data"
+   "ticker": "^HSI",
+   "level": 22272.5195,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -1.17,
+   "chg_1w_pct": -1.86,
+   "chg_1m_pct": -6.89
   },
   "VIX": {
-   "error": "no data"
+   "ticker": "^VIX",
+   "level": 21.67,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 17.39,
+   "chg_1w_pct": -8.99,
+   "chg_1m_pct": 30.46
   },
   "VIX3M": {
-   "error": "no data"
+   "ticker": "^VIX3M",
+   "level": 22.54,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 10.98,
+   "chg_1w_pct": -5.37,
+   "chg_1m_pct": 19.89
   },
   "MOVE": {
-   "error": "no data"
+   "ticker": "^MOVE",
+   "level": 90.43,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -2.47,
+   "chg_1w_pct": -5.11,
+   "chg_1m_pct": -3.67
   },
   "DXY": {
-   "error": "no data"
+   "ticker": "DX-Y.NYB",
+   "level": 104.9,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.13,
+   "chg_1w_pct": 0.86,
+   "chg_1m_pct": 3.34
   },
   "EUR/USD": {
-   "error": "no data"
+   "ticker": "EURUSD=X",
+   "level": 1.0823,
+   "asof": "2026-12-06",
+   "chg_1d_pct": 0.09,
+   "chg_1w_pct": -1.36,
+   "chg_1m_pct": -3.61
   },
   "GBP/USD": {
-   "error": "no data"
+   "ticker": "GBPUSD=X",
+   "level": 1.2984,
+   "asof": "2026-12-06",
+   "chg_1d_pct": 0.14,
+   "chg_1w_pct": -0.94,
+   "chg_1m_pct": -3.51
   },
   "USD/JPY": {
-   "error": "no data"
+   "ticker": "JPY=X",
+   "level": 160.935,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 0.22,
+   "chg_1w_pct": 1.04,
+   "chg_1m_pct": 1.56
   },
   "USD/CNH": {
-   "error": "no data"
+   "ticker": "CNH=X",
+   "level": 6.6642,
+   "asof": "2026-12-06",
+   "chg_1d_pct": null,
+   "chg_1w_pct": null,
+   "chg_1m_pct": null
   },
   "AUD/USD": {
-   "error": "no data"
+   "ticker": "AUDUSD=X",
+   "level": 0.6588,
+   "asof": "2026-12-06",
+   "chg_1d_pct": -0.49,
+   "chg_1w_pct": -0.72,
+   "chg_1m_pct": -4.95
   },
   "WTI": {
-   "error": "no data"
+   "ticker": "CL=F",
+   "level": 83.15,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -1.43,
+   "chg_1w_pct": 0.08,
+   "chg_1m_pct": -5.64
   },
   "Brent": {
-   "error": "no data"
+   "ticker": "BZ=F",
+   "level": 91.63,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -1.41,
+   "chg_1w_pct": -3.99,
+   "chg_1m_pct": -3.16
   },
   "Nat gas": {
-   "error": "no data"
+   "ticker": "NG=F",
+   "level": 3.584,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -2.05,
+   "chg_1w_pct": 2.66,
+   "chg_1m_pct": 21.12
   },
   "Copper": {
-   "error": "no data"
+   "ticker": "HG=F",
+   "level": 5.6555,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 0.67,
+   "chg_1w_pct": 2.51,
+   "chg_1m_pct": -11.67
   },
   "Gold": {
-   "error": "no data"
+   "ticker": "GC=F",
+   "level": 3783.3,
+   "asof": "2026-12-04",
+   "chg_1d_pct": 0.33,
+   "chg_1w_pct": 3.95,
+   "chg_1m_pct": -7.11
   },
   "Fed funds fut (front)": {
-   "error": "no data"
+   "ticker": "ZQ=F",
+   "level": 95.69,
+   "asof": "2026-12-04",
+   "chg_1d_pct": -0.25,
+   "chg_1w_pct": -0.45,
+   "chg_1m_pct": -0.45,
+   "implied_rate": 4.31
   },
   "SOFR 3M fut (front)": {
-   "error": "no data"
+   "ticker": "SR3=F",
+   "level": 95.7125,
+   "asof": "2026-12-04",
+   "chg_1d_pct": null,
+   "chg_1w_pct": null,
+   "chg_1m_pct": null,
+   "implied_rate": 4.287
   }
  },
  "fred": {
   "UST 2y": {
    "series": "DGS2",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 4.86,
+   "asof": "2026-12-03",
+   "chg_1d": 0.0,
+   "chg_1w": 0.25,
+   "chg_1m": 0.25
   },
   "UST 10y": {
    "series": "DGS10",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 5.08,
+   "asof": "2026-12-03",
+   "chg_1d": 0.01,
+   "chg_1w": 0.23,
+   "chg_1m": 0.13
   },
   "UST 30y": {
    "series": "DGS30",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 5.42,
+   "asof": "2026-12-03",
+   "chg_1d": 0.0,
+   "chg_1w": 0.18,
+   "chg_1m": 0.1
   },
   "UST 3m": {
    "series": "DGS3MO",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 4.34,
+   "asof": "2026-12-03",
+   "chg_1d": 0.01,
+   "chg_1w": 0.0,
+   "chg_1m": 0.13
   },
   "2s10s": {
    "series": "T10Y2Y",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 0.22,
+   "asof": "2026-12-04",
+   "chg_1d": 0.0,
+   "chg_1w": -0.03,
+   "chg_1m": -0.1
   },
   "3m10y": {
    "series": "T10Y3M",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 0.67,
+   "asof": "2026-12-04",
+   "chg_1d": -0.07,
+   "chg_1w": 0.08,
+   "chg_1m": -0.02
   },
   "10y real": {
    "series": "DFII10",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 2.95,
+   "asof": "2026-12-03",
+   "chg_1d": 0.04,
+   "chg_1w": 0.22,
+   "chg_1m": 0.3
   },
   "10y breakeven": {
    "series": "T10YIE",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 2.11,
+   "asof": "2026-12-04",
+   "chg_1d": -0.02,
+   "chg_1w": -0.04,
+   "chg_1m": -0.15
   },
   "Fed funds eff": {
    "series": "DFF",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 3.89,
+   "asof": "2026-12-03",
+   "chg_1d": 0.0,
+   "chg_1w": 0.01,
+   "chg_1m": 0.01
   },
   "SOFR": {
    "series": "SOFR",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 3.93,
+   "asof": "2026-12-03",
+   "chg_1d": -0.06,
+   "chg_1w": -0.02,
+   "chg_1m": -0.04
   },
   "US HY OAS": {
    "series": "BAMLH0A0HYM2",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 3.48,
+   "asof": "2026-12-03",
+   "chg_1d": 0.0,
+   "chg_1w": -0.29,
+   "chg_1m": 0.08
   },
   "US IG OAS": {
    "series": "BAMLC0A0CM",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 0.93,
+   "asof": "2026-12-03",
+   "chg_1d": -0.01,
+   "chg_1w": -0.06,
+   "chg_1m": 0.0
   },
   "Euro HY OAS": {
    "series": "BAMLHE00EHYIOAS",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 3.51,
+   "asof": "2026-12-03",
+   "chg_1d": 0.02,
+   "chg_1w": -0.08,
+   "chg_1m": -0.03
   },
   "NFCI": {
    "series": "NFCI",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": -0.407,
+   "asof": "2026-11-27",
+   "chg_1d": 0.013,
+   "chg_1w": 0.013,
+   "chg_1m": 0.059
   },
   "Initial claims": {
    "series": "ICSA",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 181000.0,
+   "asof": "2026-11-28",
+   "chg_1d": -10000.0,
+   "chg_1w": -10000.0,
+   "chg_1m": -14000.0
   },
   "Continuing claims": {
    "series": "CCSA",
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "level": 1730000.0,
+   "asof": "2026-11-21",
+   "chg_1d": 44000.0,
+   "chg_1w": 44000.0,
+   "chg_1m": 35000.0
   }
  }
 }

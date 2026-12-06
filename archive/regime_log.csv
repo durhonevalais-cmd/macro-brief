@@ -3,3 +3,7 @@ date,region,business_cycle_quadrant,liquidity_label,changed,note
 2026-12-04,Euro area,Stagflation,Tightening,first,"SAMPLE low confidence: HICP 3.7%/core 2.4% falling; growth not gathered"
 2026-12-04,UK,Unclassified,n/a,first,SAMPLE: no UK data gathered
 2026-12-04,China,Deflation/slowdown,n/a,first,SAMPLE low confidence: HSI -13% YTD; no NBS data
+2026-12-06,US,Reflation,Tightening,changed,"Weekly: ISM mfg 55.4 NO 56.9, services 55.8 NO 61.9, claims 181k; prices paid falling but core CPI cons 2.9% from 2.6%; Fed hiking, real 10y 2.95% (+30bp 1m), DXY +3.3% 1m"
+2026-12-06,Euro area,Deflation/slowdown,Tightening,changed,"Low confidence: HICP 3.7%/core 2.4% below cons and falling; growth unverified; ECB hike 17 Dec ~86%"
+2026-12-06,UK,Reflation,Tightening,first,"Low confidence: Q3 GDP +0.7% q/q; BoE hiked Nov, Dec hike ~80%; gilt 10y ~5.2%"
+2026-12-06,China,Deflation/slowdown,Easing,unchanged,"NBS mfg 49.4, non-mfg 49.7; CPI 0.7%, PPI 5.7% (cost-push); PBoC year-end liquidity; CGB 10y ~1.57% record low"
