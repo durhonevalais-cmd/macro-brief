@@ -6,3 +6,4 @@
 - 2026-12-08 daily: slug daecea7a-3d5d-4239-8466-cfe548af0859, https://claude.ai/artifact/U2xsCYZMHdgLEJngPboS7i
 - 2026-12-09 daily: slug 1b916a77-9329-4da9-a865-62f440ddbdb4, https://claude.ai/artifact/4QSnn5PmezNuNmmrFtzgr7
 - 2026-12-10 daily: slug f526d41f-daee-41cd-986d-3be0cacaa539, https://claude.ai/artifact/XGoGQsej2XzmveMHn8TRKe
+- 2026-12-11 daily: slug 6b6acca4-7237-45c6-9ab4-bfbcf741d451, https://claude.ai/artifact/EGLDLZeDPMfudxmyUP9Sde
