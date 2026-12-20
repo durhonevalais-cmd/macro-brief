@@ -51,3 +51,7 @@ date,region,business_cycle_quadrant,liquidity_label,changed,note
 2026-12-18,Euro area,Stagflation,Tightening,changed,"From Deflation/slowdown: ECB 2027 HICP 3.1% (from 2.5), BdF 2027 2.9% (from 1.9), DE PPI +0.4% m/m vs -0.1 (8.5% y/y); growth weak (DE GfK -31.2, BdF 2026 GDP 0.2%). Medium confidence"
 2026-12-18,UK,Deflation/slowdown,Tightening,unchanged,"Retail sales +0.3% vs -0.3% beat, GfK -22 miss; Mann hawkish; leaning Neutral"
 2026-12-18,China,Deflation/slowdown,Easing,unchanged,"10y CGB auction 1.449% (prior 1.56%); PBoC fix 6.7060 weaker than est.; CNH 6.709"
+2026-12-20,US,Reflation,Tightening,unchanged,"Weekly: S&P 7,301 +3.3% w/w, VIX 17.39 (-25%), HY 371bp (-5bp); 10y 4.98% +10bp bear steepener, real 2.86%; ZQG27 ~84% Jan hike, SR3Z27 4.705% +7.5bp; claims 181k, UMich 56.4 beat; risk appetite recovering inside Tightening"
+2026-12-20,Euro area,Stagflation,Tightening,unchanged,"Changed 18 Dec; ECB +25 to 2.75%, 2027 HICP 3.1%; DE PPI 8.5% y/y; Bund ~3.18%; ~80% odds of another hike by March; Euro HY 365bp +4bp"
+2026-12-20,UK,Deflation/slowdown,Tightening,unchanged,"Changed 16 Dec; BoE 5-4 hold; retail beat and Mann hawkish argue leaning Neutral; Q3 GDP final 22 Dec"
+2026-12-20,China,Deflation/slowdown,Easing,unchanged,"Nov activity misses; 10y CGB 1.449% auction; CNH 6.7075; LPR 21 Dec exp. unchanged; HSI -1.0% w/w, -5.5% 1m"

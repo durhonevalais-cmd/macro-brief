@@ -13,3 +13,4 @@
 - 2026-12-16 daily: slug a877a298-e00d-4466-bd4e-9ac591c924eb, https://claude.ai/artifact/MoaWKenbLBS9R5catPWBEA
 - 2026-12-17 daily: slug 8131a82e-65b8-40f4-9185-ea25157e134c, https://claude.ai/artifact/GxJKAz6VpZdPxdBu8saZrB
 - 2026-12-18 daily: slug a07a8e28-60a6-4312-a9ed-ee64d9bac860, https://claude.ai/artifact/LpN34M9tFhMNzZuKnh9SVd
+- 2026-W51 weekly (w/e 18 Dec): slug 322ef538-542e-409c-91d0-fab0131896cb, https://claude.ai/artifact/7CRFVGzu88o9eSyN3ZxTqk
