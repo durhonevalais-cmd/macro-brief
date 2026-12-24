@@ -17,3 +17,4 @@
 - 2026-12-21 daily: slug 85abd8b9-9566-4c85-b08f-a1d618504840, https://claude.ai/artifact/HWNC1Zbyea4AsV4w2wrFou
 - 2026-12-22 daily: slug 378196b7-abf8-4be5-808b-6dffcfa6db42, https://claude.ai/artifact/7rYLYL3Fm6KXR62cVVwqCM
 - 2026-12-23 daily: slug fdddeecb-198b-4f08-aa1a-8dfcc02e0975, https://claude.ai/artifact/YMDbE7Ffjpt9i7G7wf1h48
+- 2026-12-24 daily: slug 960bc22a-be5d-4292-bcd1-79f7aa460e11, https://claude.ai/artifact/KXeEsjkUnBGJMwRWb3psqr

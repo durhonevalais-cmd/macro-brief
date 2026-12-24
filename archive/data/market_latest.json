@@ -1,361 +1,366 @@
 {
- "retrieved": "2026-12-23 12:47 UTC",
+ "retrieved": "2026-12-24 12:47 UTC",
  "markets": {
   "S&P 500": {
    "ticker": "^GSPC",
-   "level": 7349.1602,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.66,
-   "chg_1w_pct": 5.22,
-   "chg_1m_pct": 6.35
+   "level": 7378.4399,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.82,
+   "chg_1w_pct": 5.8,
+   "chg_1m_pct": 1.95
   },
   "Nasdaq 100": {
    "ticker": "^NDX",
-   "level": 27897.9199,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.26,
-   "chg_1w_pct": 7.5,
-   "chg_1m_pct": 11.46
+   "level": 27865.0391,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 1.22,
+   "chg_1w_pct": 6.14,
+   "chg_1m_pct": 4.18
   },
   "Russell 2000": {
    "ticker": "^RUT",
-   "level": 2695.6599,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.32,
-   "chg_1w_pct": 2.87,
-   "chg_1m_pct": 4.41
+   "level": 2688.78,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.44,
+   "chg_1w_pct": 3.15,
+   "chg_1m_pct": 0.72
   },
   "S&P 500 fut": {
    "ticker": "ES=F",
-   "level": 7394.0,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 0.14,
-   "chg_1w_pct": 6.05,
-   "chg_1m_pct": 1.92
+   "level": 7459.25,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 0.24,
+   "chg_1w_pct": 3.65,
+   "chg_1m_pct": 3.35
   },
   "XLK": {
    "ticker": "XLK",
-   "level": 168.59,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.19,
-   "chg_1w_pct": 10.05,
-   "chg_1m_pct": 13.14
+   "level": 166.81,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 1.26,
+   "chg_1w_pct": 6.56,
+   "chg_1m_pct": 2.73
   },
   "XLF": {
    "ticker": "XLF",
-   "level": 54.95,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.07,
-   "chg_1w_pct": 2.4,
-   "chg_1m_pct": 0.7
+   "level": 55.52,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.49,
+   "chg_1w_pct": 4.42,
+   "chg_1m_pct": -0.23
   },
   "XLE": {
    "ticker": "XLE",
-   "level": 60.55,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.83,
-   "chg_1w_pct": 3.89,
-   "chg_1m_pct": 0.07
+   "level": 61.54,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.15,
+   "chg_1w_pct": 7.61,
+   "chg_1m_pct": 2.79
   },
   "XLI": {
    "ticker": "XLI",
-   "level": 166.75,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.46,
-   "chg_1w_pct": 2.84,
-   "chg_1m_pct": 6.64
+   "level": 168.57,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 1.28,
+   "chg_1w_pct": 5.28,
+   "chg_1m_pct": 3.75
   },
   "XLV": {
    "ticker": "XLV",
-   "level": 178.06,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 0.01,
-   "chg_1w_pct": -0.19,
-   "chg_1m_pct": 0.46
+   "level": 179.76,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.68,
+   "chg_1w_pct": 1.94,
+   "chg_1m_pct": 0.19
   },
   "XLY": {
    "ticker": "XLY",
-   "level": 117.54,
-   "asof": "2026-12-21",
-   "chg_1d_pct": -0.11,
-   "chg_1w_pct": 1.83,
-   "chg_1m_pct": 4.52
+   "level": 118.39,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.26,
+   "chg_1w_pct": 4.46,
+   "chg_1m_pct": 1.25
   },
   "XLP": {
    "ticker": "XLP",
-   "level": 87.26,
-   "asof": "2026-12-21",
-   "chg_1d_pct": -2.11,
-   "chg_1w_pct": -2.01,
-   "chg_1m_pct": -3.54
+   "level": 88.37,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.47,
+   "chg_1w_pct": 0.74,
+   "chg_1m_pct": -2.22
   },
   "XLU": {
    "ticker": "XLU",
-   "level": 42.84,
-   "asof": "2026-12-21",
-   "chg_1d_pct": -0.3,
-   "chg_1w_pct": 1.64,
-   "chg_1m_pct": 0.35
+   "level": 43.35,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.6,
+   "chg_1w_pct": 3.31,
+   "chg_1m_pct": 0.07
   },
   "XLB": {
    "ticker": "XLB",
-   "level": 48.85,
-   "asof": "2026-12-21",
-   "chg_1d_pct": -0.22,
-   "chg_1w_pct": -0.51,
-   "chg_1m_pct": 1.06
+   "level": 49.31,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.86,
+   "chg_1w_pct": 2.86,
+   "chg_1m_pct": -1.18
   },
   "XLRE": {
    "ticker": "XLRE",
-   "level": 43.94,
-   "asof": "2026-12-21",
-   "chg_1d_pct": -0.81,
-   "chg_1w_pct": 0.92,
-   "chg_1m_pct": 3.49
+   "level": 44.64,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.9,
+   "chg_1w_pct": 2.01,
+   "chg_1m_pct": 4.06
   },
   "XLC": {
    "ticker": "XLC",
-   "level": 115.23,
-   "asof": "2026-12-21",
-   "chg_1d_pct": 1.09,
-   "chg_1w_pct": 5.86,
-   "chg_1m_pct": 15.2
+   "level": 116.62,
+   "asof": "2026-12-23",
+   "chg_1d_pct": 0.34,
+   "chg_1w_pct": 7.19,
+   "chg_1m_pct": 12.57
   },
   "Euro Stoxx 50": {
    "ticker": "^STOXX50E",
-   "level": 6241.5601,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 1.32,
-   "chg_1w_pct": 4.92,
-   "chg_1m_pct": 2.75
+   "level": 6241.5,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 0.0,
+   "chg_1w_pct": 3.14,
+   "chg_1m_pct": 3.96
   },
   "DAX": {
    "ticker": "^GDAXI",
-   "level": 26328.9805,
+   "level": 26305.6191,
    "asof": "2026-12-23",
-   "chg_1d_pct": 2.1,
-   "chg_1w_pct": 6.07,
-   "chg_1m_pct": 3.91
+   "chg_1d_pct": 1.41,
+   "chg_1w_pct": 5.97,
+   "chg_1m_pct": 3.82
   },
   "FTSE 100": {
    "ticker": "^FTSE",
-   "level": 10901.6602,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 1.38,
-   "chg_1w_pct": 3.86,
-   "chg_1m_pct": 4.02
+   "level": 10946.3203,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 0.36,
+   "chg_1w_pct": 3.3,
+   "chg_1m_pct": 4.58
   },
   "CSI 300": {
    "ticker": "000300.SS",
-   "level": 3929.449,
-   "asof": "2026-12-23",
+   "level": 3929.4973,
+   "asof": "2026-12-24",
    "chg_1d_pct": null,
    "chg_1w_pct": null,
    "chg_1m_pct": null
   },
   "Hang Seng": {
    "ticker": "^HSI",
-   "level": 22593.4902,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 1.7,
-   "chg_1w_pct": 2.9,
-   "chg_1m_pct": 0.94
+   "level": 22697.4102,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 0.46,
+   "chg_1w_pct": 3.77,
+   "chg_1m_pct": 2.15
   },
   "VIX": {
    "ticker": "^VIX",
-   "level": 17.21,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 1.24,
-   "chg_1w_pct": -27.6,
-   "chg_1m_pct": -35.35
+   "level": 15.57,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -0.7,
+   "chg_1w_pct": -23.6,
+   "chg_1m_pct": -40.93
   },
   "VIX3M": {
-   "error": "no data"
+   "ticker": "^VIX3M",
+   "level": 19.16,
+   "asof": "2026-12-23",
+   "chg_1d_pct": -4.82,
+   "chg_1w_pct": -21.83,
+   "chg_1m_pct": -24.86
   },
   "MOVE": {
    "ticker": "^MOVE",
-   "level": 86.93,
-   "asof": "2026-12-21",
-   "chg_1d_pct": -0.13,
-   "chg_1w_pct": -5.88,
-   "chg_1m_pct": -18.23
+   "level": 85.05,
+   "asof": "2026-12-23",
+   "chg_1d_pct": -2.12,
+   "chg_1w_pct": -1.74,
+   "chg_1m_pct": -15.72
   },
   "DXY": {
    "ticker": "DX-Y.NYB",
-   "level": 106.348,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 0.18,
-   "chg_1w_pct": -0.26,
-   "chg_1m_pct": 1.94
+   "level": 106.206,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -0.15,
+   "chg_1w_pct": 0.15,
+   "chg_1m_pct": 2.31
   },
   "EUR/USD": {
    "ticker": "EURUSD=X",
-   "level": 1.0681,
-   "asof": "2026-12-23",
-   "chg_1d_pct": -0.23,
-   "chg_1w_pct": -0.73,
-   "chg_1m_pct": -2.64
+   "level": 1.0697,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -0.05,
+   "chg_1w_pct": 0.24,
+   "chg_1m_pct": -1.93
   },
   "GBP/USD": {
    "ticker": "GBPUSD=X",
-   "level": 1.2764,
-   "asof": "2026-12-23",
-   "chg_1d_pct": -0.11,
-   "chg_1w_pct": -0.6,
-   "chg_1m_pct": -2.53
+   "level": 1.2779,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -0.14,
+   "chg_1w_pct": 0.15,
+   "chg_1m_pct": -1.96
   },
   "USD/JPY": {
    "ticker": "JPY=X",
-   "level": 161.787,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 0.06,
-   "chg_1w_pct": -0.0,
-   "chg_1m_pct": 1.8
+   "level": 161.955,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 0.21,
+   "chg_1w_pct": -0.12,
+   "chg_1m_pct": 1.85
   },
   "USD/CNH": {
    "ticker": "CNH=X",
-   "level": 6.7095,
-   "asof": "2026-12-23",
+   "level": 6.6825,
+   "asof": "2026-12-24",
    "chg_1d_pct": null,
    "chg_1w_pct": null,
    "chg_1m_pct": null
   },
   "AUD/USD": {
    "ticker": "AUDUSD=X",
-   "level": 0.6496,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 0.04,
-   "chg_1w_pct": 1.02,
-   "chg_1m_pct": -2.18
+   "level": 0.6517,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 0.18,
+   "chg_1w_pct": 1.96,
+   "chg_1m_pct": -1.7
   },
   "WTI": {
    "ticker": "CL=F",
-   "level": 82.03,
-   "asof": "2026-12-23",
-   "chg_1d_pct": -2.74,
-   "chg_1w_pct": 4.71,
-   "chg_1m_pct": 2.32
+   "level": 80.65,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -0.79,
+   "chg_1w_pct": -1.06,
+   "chg_1m_pct": -1.71
   },
   "Brent": {
    "ticker": "BZ=F",
-   "level": 89.04,
-   "asof": "2026-12-23",
-   "chg_1d_pct": -5.18,
-   "chg_1w_pct": 3.32,
-   "chg_1m_pct": -0.37
+   "level": 87.91,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -3.02,
+   "chg_1w_pct": -1.95,
+   "chg_1m_pct": -3.82
   },
   "Nat gas": {
    "ticker": "NG=F",
-   "level": 3.179,
-   "asof": "2026-12-23",
-   "chg_1d_pct": -11.18,
-   "chg_1w_pct": -18.42,
-   "chg_1m_pct": -0.16
+   "level": 3.12,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -11.94,
+   "chg_1w_pct": -13.5,
+   "chg_1m_pct": -6.11
   },
   "Copper": {
    "ticker": "HG=F",
-   "level": 5.444,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 1.03,
-   "chg_1w_pct": 4.24,
-   "chg_1m_pct": -3.25
+   "level": 5.501,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 1.66,
+   "chg_1w_pct": 1.65,
+   "chg_1m_pct": 2.58
   },
   "Gold": {
    "ticker": "GC=F",
-   "level": 3611.3999,
-   "asof": "2026-12-23",
-   "chg_1d_pct": 0.11,
-   "chg_1w_pct": -0.75,
-   "chg_1m_pct": -1.1
+   "level": 3653.5,
+   "asof": "2026-12-24",
+   "chg_1d_pct": 0.96,
+   "chg_1w_pct": -2.17,
+   "chg_1m_pct": 2.57
   },
   "Fed funds fut (front)": {
    "ticker": "ZQ=F",
-   "level": 95.65,
-   "asof": "2026-12-23",
-   "chg_1d_pct": -0.29,
+   "level": 95.645,
+   "asof": "2026-12-24",
+   "chg_1d_pct": -0.3,
    "chg_1w_pct": -0.3,
-   "chg_1m_pct": -0.49,
-   "implied_rate": 4.35
+   "chg_1m_pct": -0.5,
+   "implied_rate": 4.355
   },
   "SOFR 3M fut (front)": {
    "ticker": "SR3=F",
-   "level": 95.365,
-   "asof": "2026-12-23",
+   "level": 95.37,
+   "asof": "2026-12-24",
    "chg_1d_pct": null,
    "chg_1w_pct": null,
    "chg_1m_pct": null,
-   "implied_rate": 4.635
+   "implied_rate": 4.63
   }
  },
  "fred": {
   "UST 2y": {
    "series": "DGS2",
-   "level": 4.86,
-   "asof": "2026-12-21",
-   "chg_1d": 0.05,
-   "chg_1w": 0.14,
-   "chg_1m": 0.23
+   "level": 4.85,
+   "asof": "2026-12-22",
+   "chg_1d": -0.01,
+   "chg_1w": 0.18,
+   "chg_1m": 0.22
   },
   "UST 10y": {
    "series": "DGS10",
    "level": 5.02,
-   "asof": "2026-12-21",
-   "chg_1d": 0.04,
-   "chg_1w": 0.16,
+   "asof": "2026-12-22",
+   "chg_1d": 0.0,
+   "chg_1w": 0.18,
    "chg_1m": 0.1
   },
   "UST 30y": {
    "series": "DGS30",
    "level": 5.41,
-   "asof": "2026-12-21",
-   "chg_1d": 0.04,
+   "asof": "2026-12-22",
+   "chg_1d": 0.0,
    "chg_1w": 0.17,
    "chg_1m": 0.1
   },
   "UST 3m": {
    "series": "DGS3MO",
    "level": 4.45,
-   "asof": "2026-12-21",
-   "chg_1d": 0.03,
+   "asof": "2026-12-22",
+   "chg_1d": 0.0,
    "chg_1w": 0.06,
    "chg_1m": 0.13
   },
   "2s10s": {
    "series": "T10Y2Y",
    "level": 0.17,
-   "asof": "2026-12-22",
-   "chg_1d": 0.01,
-   "chg_1w": 0.0,
+   "asof": "2026-12-23",
+   "chg_1d": 0.0,
+   "chg_1w": -0.02,
    "chg_1m": -0.12
   },
   "3m10y": {
    "series": "T10Y3M",
    "level": 0.57,
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "chg_1d": 0.0,
-   "chg_1w": 0.12,
-   "chg_1m": -0.03
+   "chg_1w": 0.06,
+   "chg_1m": 0.02
   },
   "10y real": {
    "series": "DFII10",
-   "level": 2.87,
-   "asof": "2026-12-21",
-   "chg_1d": 0.03,
+   "level": 2.86,
+   "asof": "2026-12-22",
+   "chg_1d": -0.01,
    "chg_1w": 0.09,
-   "chg_1m": 0.1
+   "chg_1m": 0.09
   },
   "10y breakeven": {
    "series": "T10YIE",
-   "level": 2.16,
-   "asof": "2026-12-22",
+   "level": 2.17,
+   "asof": "2026-12-23",
    "chg_1d": 0.01,
-   "chg_1w": 0.09,
-   "chg_1m": 0.01
+   "chg_1w": 0.08,
+   "chg_1m": 0.04
   },
   "Fed funds eff": {
    "series": "DFF",
    "level": 4.14,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "chg_1d": 0.0,
    "chg_1w": 0.0,
    "chg_1m": 0.26
@@ -363,42 +368,42 @@
   "SOFR": {
    "series": "SOFR",
    "level": 4.17,
-   "asof": "2026-12-21",
-   "chg_1d": -0.01,
-   "chg_1w": 0.03,
+   "asof": "2026-12-22",
+   "chg_1d": 0.0,
+   "chg_1w": -0.03,
    "chg_1m": 0.25
   },
   "US HY OAS": {
    "series": "BAMLH0A0HYM2",
-   "level": 3.57,
-   "asof": "2026-12-21",
-   "chg_1d": -0.08,
-   "chg_1w": -0.28,
-   "chg_1m": -0.19
+   "level": 3.58,
+   "asof": "2026-12-22",
+   "chg_1d": 0.01,
+   "chg_1w": -0.33,
+   "chg_1m": -0.18
   },
   "US IG OAS": {
    "series": "BAMLC0A0CM",
-   "level": 0.96,
-   "asof": "2026-12-21",
-   "chg_1d": -0.01,
-   "chg_1w": -0.05,
-   "chg_1m": -0.02
+   "level": 0.97,
+   "asof": "2026-12-22",
+   "chg_1d": 0.01,
+   "chg_1w": -0.06,
+   "chg_1m": -0.01
   },
   "Euro HY OAS": {
    "series": "BAMLHE00EHYIOAS",
-   "level": 3.55,
-   "asof": "2026-12-21",
-   "chg_1d": -0.05,
-   "chg_1w": -0.11,
-   "chg_1m": 0.01
+   "level": 3.54,
+   "asof": "2026-12-22",
+   "chg_1d": -0.01,
+   "chg_1w": -0.13,
+   "chg_1m": 0.0
   },
   "NFCI": {
    "series": "NFCI",
-   "level": -0.433,
-   "asof": "2026-12-11",
-   "chg_1d": -0.004,
-   "chg_1w": -0.004,
-   "chg_1m": 0.006
+   "level": -0.438,
+   "asof": "2026-12-18",
+   "chg_1d": -0.005,
+   "chg_1w": -0.005,
+   "chg_1m": -0.005
   },
   "Initial claims": {
    "series": "ICSA",
