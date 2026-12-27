@@ -23,7 +23,7 @@
    "net_chg_wow": -850,
    "net_pct_oi": 0.1,
    "net_pct_oi_chg_pp": -0.4,
-   "pct_3y": 12.0,
+   "pct_3y": 13.0,
    "crowded": "",
    "streak_weeks": -5,
    "open_interest": 231065
@@ -75,7 +75,7 @@
    "net_chg_wow": 2242,
    "net_pct_oi": 8.1,
    "net_pct_oi_chg_pp": 0.8,
-   "pct_3y": 29.0,
+   "pct_3y": 28.0,
    "crowded": "",
    "streak_weeks": 1,
    "open_interest": 296535
@@ -127,7 +127,7 @@
    "net_chg_wow": 8808,
    "net_pct_oi": 48.0,
    "net_pct_oi_chg_pp": 14.4,
-   "pct_3y": 78.0,
+   "pct_3y": 77.0,
    "crowded": "",
    "streak_weeks": 1,
    "open_interest": 1873642
@@ -231,7 +231,7 @@
    "net_chg_wow": -97788,
    "net_pct_oi": 40.1,
    "net_pct_oi_chg_pp": -2.3,
-   "pct_3y": 22.0,
+   "pct_3y": 21.0,
    "crowded": "",
    "streak_weeks": -1,
    "open_interest": 3976427
@@ -257,7 +257,7 @@
    "net_chg_wow": 48120,
    "net_pct_oi": 51.5,
    "net_pct_oi_chg_pp": 0.9,
-   "pct_3y": 98.0,
+   "pct_3y": 97.0,
    "crowded": "crowded long",
    "streak_weeks": 2,
    "open_interest": 6300708
@@ -283,7 +283,7 @@
    "net_chg_wow": -9953,
    "net_pct_oi": 41.6,
    "net_pct_oi_chg_pp": -0.2,
-   "pct_3y": 49.0,
+   "pct_3y": 50.0,
    "crowded": "",
    "streak_weeks": -1,
    "open_interest": 2502749
@@ -322,7 +322,7 @@
    "net_chg_wow": 4507,
    "net_pct_oi": 11.7,
    "net_pct_oi_chg_pp": 9.1,
-   "pct_3y": 81.0,
+   "pct_3y": 82.0,
    "crowded": "",
    "streak_weeks": 1,
    "open_interest": 50343
@@ -361,7 +361,7 @@
    "net_chg_wow": 5304,
    "net_pct_oi": 29.1,
    "net_pct_oi_chg_pp": 0.5,
-   "pct_3y": 22.0,
+   "pct_3y": 23.0,
    "crowded": "",
    "streak_weeks": 2,
    "open_interest": 849851
@@ -413,7 +413,7 @@
    "net_chg_wow": 433,
    "net_pct_oi": -14.1,
    "net_pct_oi_chg_pp": 0.5,
-   "pct_3y": 73.0,
+   "pct_3y": 74.0,
    "crowded": "",
    "streak_weeks": 1,
    "open_interest": 253724
@@ -426,7 +426,7 @@
    "net_chg_wow": 2662,
    "net_pct_oi": -5.2,
    "net_pct_oi_chg_pp": 0.3,
-   "pct_3y": 66.0,
+   "pct_3y": 67.0,
    "crowded": "",
    "streak_weeks": 1,
    "open_interest": 292002
