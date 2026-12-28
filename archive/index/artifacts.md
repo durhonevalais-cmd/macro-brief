@@ -20,3 +20,4 @@
 - 2026-12-24 daily: slug 960bc22a-be5d-4292-bcd1-79f7aa460e11, https://claude.ai/artifact/KXeEsjkUnBGJMwRWb3psqr
 - 2026-12-25 daily (holiday): slug 75b6171c-22df-4eff-8d7e-b9e60b5b4511, https://claude.ai/artifact/FY4PuLxWhUYgf9XFdS3ofW
 - 2026-W52 weekly (w/e 25 Dec): slug 780897ca-01db-4610-bb8c-9e61903f1fc3, https://claude.ai/artifact/Fph577Fc8Yai7EZ9V9ivki
+- 2026-12-28 daily: slug 1abe1007-4c09-41f8-a6f2-4f09f5f4546f, https://claude.ai/artifact/4JXqQqPkbmTnW8UtQ4zShc
