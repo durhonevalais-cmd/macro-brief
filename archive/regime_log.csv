@@ -91,3 +91,7 @@ date,region,business_cycle_quadrant,liquidity_label,changed,note
 2026-12-30,Euro area,Stagflation,Tightening,unchanged,Bund 3.29%; Spain Dec CPI 3.5% vs 3.7 cons but core 2.6% unchanged
 2026-12-30,UK,Deflation/slowdown,Tightening,unchanged,No new data; gilt 5.08%; at least two hikes priced for 2027; leaning Neutral
 2026-12-30,China,Deflation/slowdown,Easing,unchanged,"No concrete countermeasure yet; HSI +1.0%, CNH 6.661; PMI 31 Dec 01:30"
+2026-12-31,US,Reflation,Tightening,unchanged,"Daily: Chicago PMI 53.9 (trigger < 53), WTI +5.7% to 80.7 on Iran strike report, copper +8.9% on tariff; 10y 5.15%; ~88% Jan hike, SR3Z27 4.80%; VIX 17.9; close to Stagflation"
+2026-12-31,Euro area,Stagflation,Tightening,unchanged,Bund flat 3.29%; EUR/USD 1.0588; oil up
+2026-12-31,UK,Deflation/slowdown,Tightening,unchanged,Gilt 5.14% (+6bp); two hikes priced for 2027; Neutral lean dropped
+2026-12-31,China,Deflation/slowdown,Easing,unchanged,"NBS mfg PMI 49.5 in line, non-mfg 50.0; CSI 300 +0.9%; no countermeasure yet, chip law in force 1 Jan"
