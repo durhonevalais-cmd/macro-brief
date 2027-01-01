@@ -95,3 +95,7 @@ date,region,business_cycle_quadrant,liquidity_label,changed,note
 2026-12-31,Euro area,Stagflation,Tightening,unchanged,Bund flat 3.29%; EUR/USD 1.0588; oil up
 2026-12-31,UK,Deflation/slowdown,Tightening,unchanged,Gilt 5.14% (+6bp); two hikes priced for 2027; Neutral lean dropped
 2026-12-31,China,Deflation/slowdown,Easing,unchanged,"NBS mfg PMI 49.5 in line, non-mfg 50.0; CSI 300 +0.9%; no countermeasure yet, chip law in force 1 Jan"
+2027-01-01,US,Reflation,Tightening,unchanged,"Holiday: 10y 5.20% (+14bp), SR3Z27 4.90% (+15bp), WTI 80.87; claims 188k distorted by cyberattacks; HYG below 10d avg; ISM 5 Jan tests Stagflation risk"
+2027-01-01,Euro area,Stagflation,Tightening,unchanged,"Bund 3.29%; March hike odds ~60%; EUR/USD 1.0552; HICP 6 Jan"
+2027-01-01,UK,Deflation/slowdown,Tightening,unchanged,"Gilt 5.14% (+7bp); at least two hikes priced for 2027"
+2027-01-01,China,Deflation/slowdown,Easing,unchanged,"MOFCOM vows countermeasures to US car ban, none named; chip law in force 1-2 Jan; rare earth pause ends 10 Jan"
